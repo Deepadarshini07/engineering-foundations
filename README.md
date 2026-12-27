@@ -1,4 +1,22 @@
-## Git Conventions
+## Day 7 - GitHub Collaboration
+
+This project uses Git for version control.
+
+GitHub is used for remote repository hosting, collaboration and pull request reviews.
+
+Security practices:
+- Keep student repositories private.
+- Never commit passwords or API credentials.
+- Review changes before pushing## Day 7 - GitHub Collaboration
+
+This project uses Git for version control.
+
+GitHub is used for remote repository hosting, collaboration and pull request reviews.
+
+Security practices:
+- Keep student repositories private.
+- Never commit passwords or API credentials.
+- Review changes before pushing.## Git Conventions
 
 ### Branch Naming
 Use descriptive branch names such as:
