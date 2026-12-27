@@ -1,1 +1,5 @@
+Project status: Updated successfully after conflict resolution<<<<<<< HEAD
 Project status: Main branch versionProject status: Initial versionProject status: Initial version
+=======
+Project status: Feature branch versionProject status: Initial versionProject status: Initial version
+>>>>>>> feature/update-note
