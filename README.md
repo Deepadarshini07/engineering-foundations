@@ -1,4 +1,17 @@
-# Engineering Foundations
+## Git Conventions
+
+### Branch Naming
+Use descriptive branch names such as:
+- feature/add-login
+- docs/update-notes
+- fix/server-error
+
+### Commit Messages
+Use short, meaningful commit messages.
+Examples:
+- Add project README
+- Fix log parsing error
+- Document network diagnosis# Engineering Foundations
 
 This repository contains my 10-day hands-on engineering foundations exercises.
 
