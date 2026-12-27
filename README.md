@@ -13,3 +13,6 @@ This repository contains my 10-day hands-on engineering foundations exercises.
 ## Student Details
 Name: Deepadarshini
 Register Number: URK24CS1237
+
+## Network diagnostic note
+Use curl -i to inspect HTTP status.
