@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Day 7 - GitHub Collaboration
 
 This project uses Git for version control.
@@ -23,7 +24,6 @@ Use descriptive branch names such as:
 - feature/add-login
 - docs/update-notes
 - fix/server-error
-
 ### Commit Messages
 Use short, meaningful commit messages.
 Examples:
@@ -47,3 +47,6 @@ Register Number: URK24CS1237
 
 ## Network diagnostic note
 Use curl -i to inspect HTTP status.
+=======
+# engineering-foundations
+>>>>>>> ea67f96e2b664ba637ab0e66e1ccfcf4936545d0
