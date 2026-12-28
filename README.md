@@ -50,3 +50,6 @@ Use curl -i to inspect HTTP status.
 =======
 # engineering-foundations
 >>>>>>> ea67f96e2b664ba637ab0e66e1ccfcf4936545d0
+
+## Local checks
+Run python -m pytest -q.
